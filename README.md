@@ -1,145 +1,127 @@
-# <h1 align="center">Hi 👋, I'm Suraj Singh</h1>
+# Hi, I'm Suraj Singh
 
-<p align="center">
-  <b>Data Engineer | AI/ML Enthusiast | Building scalable data & AI systems</b>
-</p>
+**Data Engineer | AI/ML | Building cloud-native data and AI systems**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/suraj-singh-53b950233/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:surajsinghshan53@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/SurajSingh53">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surajsingh53/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surajsinghshan53@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SurajSingh53)
 
 ---
 
-## 🚀 About Me
+## About
 
-* 💼 Currently working as a **Junior Data Engineer @ Endava**
-* 🎓 B.Tech in **Computer Science Engineering (AI & ML)** from Walchand Institute of Technology
-* 🧠 Passionate about **Data Engineering, AI/ML Systems, NLP, and Distributed Architectures**
-* ⚡ Experienced in building scalable pipelines using **PySpark, Apache Spark, Airflow, Kafka, and Databricks**
-* ☁️ Working with cloud & modern data stack technologies across **AWS, Azure, and GCP**
-* 🤖 Exploring **LLMs, RAG Systems, Vector Search, and AI-powered applications**
-* 📄 Published a **Scopus-indexed research paper** on ML-based legal document translation
+- Data Engineer at **Endava**, promoted from Junior Data Engineer
+- **1.5+ years** across data engineering and applied machine learning
+- B.Tech in Computer Science and Engineering (AI & ML), **CGPA 9.5/10**
+- Build data pipelines, lakehouse platforms, computer-vision workflows, and AI-powered analytics
+- Work across Azure, Databricks, Microsoft Fabric, Snowflake, and Google Cloud
 
----
+## Tech Stack
 
-## 🛠️ Tech Stack
+**Languages:** Python, SQL
 
-### 👨‍💻 Languages
+**Data Engineering:** PySpark, Apache Spark, Spark SQL, Spark Structured Streaming, Kafka, Airflow, dbt, SSIS, ETL/ELT, incremental loading, CDC
 
-`Python` `SQL` `Java` `JavaScript`
+**Platforms and Cloud:** Microsoft Fabric, OneLake, Databricks, Delta Lake, Snowflake, Azure, GCP, AWS
 
-### ⚙️ Data Engineering
+**Databases and Analytics:** PostgreSQL, MySQL, SQL Server, MongoDB, Power BI, Tableau, SSRS
 
-`Apache Spark` `PySpark` `Apache Airflow` `Kafka` `ETL/ELT Pipelines` `Data Modeling` `Databricks` `Snoflake`
+**AI and Machine Learning:** Computer vision, Hugging Face, Optuna, NLP, LLMs, RAG, Sentence Transformers, vector search, Presidio, Gemini, Ollama
 
-### ☁️ Cloud & DevOps
+**Backend and Tools:** Flask, FastAPI, REST APIs, Docker, Podman, Git, Linux, CI/CD
 
-`AWS` `Azure` `GCP` `Docker` `Podman` `CI/CD`
+## Professional Experience
 
-### 🗄️ Databases
+### Data Engineer — Endava
+**Bangalore, India | Feb 2025 – Present**  
+*Promoted from Junior Data Engineer*
 
-`PostgreSQL` `MySQL` `MongoDB` `Snowflake`
+- Built a Flask service on Google Cloud Run using PyMuPDF, OCRmyPDF, Tesseract, and Gemini to extract four fiscal indicators from NGO reports: fiscal year, revenue, expenses, and operating surplus.
+- Co-developed an AI guardrail framework for PII/PHI, prompt injection, toxicity, secrets, harmful content, and data leakage; evaluated it with 50 test prompts and authored 25 credential-spill cases plus 30,000 safe regression prompts.
+- Implemented a local RAG pipeline with Python, Ollama, PostgreSQL/pgvector, and Podman; measured approximately 8 minutes to process a 1 MB PDF and 10–15 minutes per query.
+- Contributed image annotation and model evaluation to a pharmacy computer-vision system for detecting broken pills and colour, shape, and size anomalies; researched model licensing for commercial use.
 
-### 🤖 AI / ML
+### Machine Learning Engineer Intern — Ignitus
+**Remote | Sep 2023 – Mar 2024**
 
-`NLP` `LLMs` `RAG Systems` `Vector Search` `Scikit-learn` `Transformers`
+- Built Python text-generation models using Markov Models and Hidden Markov Models, trained on more than 100,000 Reddit posts.
+- Developed a sentiment-analysis pipeline processing more than 1,000 URLs per run and generating sentiment features and polarity scores.
+- Created reproducible machine-learning workflows for data ingestion, feature engineering, model evaluation, and experiment tracking.
 
-### 🌐 Backend & APIs
+## Selected Projects
 
-`FastAPI` `Flask` `REST APIs`
+### Pharmacy Pill Inspection and Analytics — Walgreens
+**Azure | Databricks | Hugging Face | Computer Vision | Optuna**
 
----
+- Built a computer-vision workflow receiving pill-bottle images from multiple micro-fulfillment centers.
+- Tuned Hugging Face vision models with Optuna to flag broken, incorrect, and mixed pills.
+- Stored inspection results in tables and surfaced them through dashboards for operational analysis.
 
-## 💼 Professional Experience
+### Insurance Analytics Platform — Convex
+**Snowflake | Cortex AI | Streamlit**
 
-### 🏢 Junior Data Engineer — Endava LLC
+- Built a Snowflake-based analytics platform that brings insurance data, analysis, dashboards, and insights together.
+- Used Cortex AI to support natural-language questions over data and Snowflake Streamlit apps for interactive analysis.
 
-📍 Bangalore, India | **Feb 2025 – Present**
+### Course Information Assistant — King's College London
+**Power Apps | Dataverse | Power Automate**
 
-* Developed Python-based backend services and APIs, reducing latency by 20%
-* Built scalable Spark-based pipelines for structured and semi-structured data
-* Owned end-to-end CI/CD pipeline development, validation, deployment, and monitoring
-* Implemented Dockerized services and automated data workflows
-* Designed role-based access and collaborated with cross-functional production teams
+- Built a chatbot that helps users find course information, fee structures, and answers to common queries.
+- Connected it to existing systems using Power Apps, Dataverse, and Power Automate.
 
-### 🤖 Machine Learning Engineer Intern — Ignitus
+### Manufacturing Analytics Platform
+**PySpark | Microsoft Fabric | OneLake | Delta Lake | Snowflake | Power BI**
 
-📍 Remote | **Sep 2023 – Mar 2024**
+- Designed a Bronze–Silver–Gold lakehouse structure for organizing manufacturing data into analytics-ready layers.
+- Built batch and incremental Spark transformations, data-quality checks, and dimensional Gold-layer marts for reporting.
 
-* Built NLP pipelines for legal text cleaning, transformation, and feature engineering
-* Developed ML workflows for AI-driven real-world applications
-* Maintained scalable and reproducible ML pipelines for large datasets
+### Document RAG Assistant
+**Python | Sentence Transformers | Chroma**
 
----
+- Built a document-question-answering application using chunking, semantic embeddings, and vector search.
+- Generated source-grounded responses from retrieved passages.
 
-## 📌 Featured Projects
+[View the project repository](https://github.com/SurajSingh53/alex)
 
-### 🏭 Manufacturing Analytics Data Pipeline
+### Real-Time Market Data Pipeline
+**Kafka | Spark Structured Streaming | Airflow | Snowflake | dbt**
 
-**Tech:** `Python` `SQL` `Azure Fabric` `AWS` `Snowflake`
+- Built a streaming workflow to process market-data events and load transformed data into Snowflake.
+- Orchestrated workflows with Airflow and created modular dbt transformations with data-quality tests.
 
-* Built a cloud-native medallion architecture pipeline (Bronze, Silver, Gold)
-* Developed ETL pipelines and backend processing systems for analytics-ready datasets
-* Implemented incremental processing using cloud-native tools and event-driven workflows
+[View the project repository](https://github.com/SurajSingh53/end-to-end-pipeline)
 
----
+## Certifications
 
-### 🧠 Alex & Mini Alex (RAG System)
+- Microsoft Certified: Fabric Data Engineer Associate (DP-700)
+- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+- SnowPro Core Certification
+- Databricks Certified Data Engineer Associate
+- AWS Certified Cloud Practitioner
+- Google Cloud Associate Data Practitioner
 
-**Tech:** `Python` `NLP` `Vector Search` `LLMs`
+**Additional learning:** Snowflake Hands-On Essentials workshops and badges
 
-* Built an LLM-powered assistant for document understanding and contextual Q&A
-* Implemented semantic search using sentence transformers
-* Improved response quality using local LLMs like Llama & Mistral
+## Education
 
----
+### B.Tech — Computer Science and Engineering (AI & ML)
+Walchand Institute of Technology | 2021–2025  
+**CGPA: 9.5/10**
 
-### 📡 Real-Time Stock Market Data Pipeline
+### Class XII — PCMB
+Kendriya Vidyalaya (KVS) | **94%**
 
-**Tech:** `Kafka` `Airflow` `Snowflake` `Python`
+### Class X
+Kendriya Vidyalaya (KVS) | **94%**
 
-* Built a real-time ingestion and processing system using APIs & Apache Kafka
-* Orchestrated workflows with Airflow and DBT transformations
-* Containerized the solution using Docker and delivered analytics dashboards
+## Achievements and Publications
 
----
+- **Codex Hackathon APAC & MENA Runner-up** — AI-powered staffing solution; runner-up among 126 teams
+- **Scopus-indexed publication** — Machine-learning-based legal document translation and simplification
+- **Smart India Hackathon Finalist** — AI-based power system vulnerability detection
 
-## 🏆 Certifications & Achievements
+## Connect
 
-* 🎖️ Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
-* 🎖️ Microsoft Certified: Azure Data Engineer Associate (DP-203)
-* 🎖️ Databricks Certified Data Engineer Associate
-* 🎖️ AWS Cloud Practitioner
-* 🏅 Smart India Hackathon Finalist — AI-based Power System Vulnerability Detection
-* 📚 Published Scopus-indexed paper on ML-based Legal Document Translation
-
----
-
-## 🌱 Currently Learning
-
-* Advanced Data Lakehouse Architectures
-* Distributed Systems & Performance Optimization
-* AI Agents & Multi-Agent Systems
-* Production-grade RAG Pipelines
-
----
-
-## 🤝 Connect With Me
-
-* 💼 LinkedIn: [https://www.linkedin.com/in/surajsingh53/](https://www.linkedin.com/in/suraj-singh-53b950233/)
-* 🧠 GitHub: [https://github.com/SurajSingh53](https://github.com/SurajSingh53)
-* ✉️ Email: [surajsinghshan53@gmail.com](mailto:surajsinghshan53@gmail.com)
-
----
-
-<p align="center">
-  <i>"Stay curious. Build scalable systems. Ship impactful products." 🚀</i>
-</p>
+- LinkedIn: [linkedin.com/in/surajsingh53](https://www.linkedin.com/in/surajsingh53/)
+- GitHub: [github.com/SurajSingh53](https://github.com/SurajSingh53)
+- Email: [surajsinghshan53@gmail.com](mailto:surajsinghshan53@gmail.com)
